@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zyra Development — Standalone NUI Framework</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" />
+    <link rel="stylesheet" href="style.css?v=zyra_nui_v1">
+</head>
+<body class="asccochi-body">
+
+    <!-- 3D Floating Interaction Hint (Rental Style) -->
+    <div id="asccochi-interact-container" style="display: none;">
+        <div class="asccochi-interact-wrapper">
+            <div class="asccochi-key-box" id="asccochi-key-el">
+                <span>E</span>
+            </div>
+            <div class="asccochi-text-box" id="asccochi-text-el">
+                <span class="asccochi-interact-title">INTERACTUAR</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Rental-Style Liquid Glass Menu (Store / Products / Passes / Vehicles) -->
+    <div id="zyra-main-container" style="display: none;">
+        <div class="asccochi-wrapper">
+            <div class="asccochi-top-bar">
+                <div class="asccochi-title-section">
+                    <div class="asccochi-icon-badge">
+                        <i class="fa-solid fa-key asccochi-key-icon" id="zyra-header-icon"></i>
+                    </div>
+                    <div class="asccochi-title-text">
+                        <span id="zyra-header-title">MENÚ ZYRA</span>
+                        <span class="asccochi-sub-text" id="zyra-header-sub">ZYRA DEVELOPMENT</span>
+                    </div>
+                </div>
+                <div class="asccochi-search-section">
+                    <div class="asccochi-duration-badge" id="zyra-badge-info">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span id="zyra-badge-text">SISTEMA ZYRA</span>
+                    </div>
+                    <div class="asccochi-search-input-wrapper">
+                        <input type="text" id="zyra-search" placeholder="BUSCAR...">
+                        <i class="fa-solid fa-magnifying-glass asccochi-search-icon"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="asccochi-content-area">
+                <div class="asccochi-categories" id="zyra-tabs-holder"></div>
+                <div class="asccochi-grid" id="zyra-cards-holder"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Liquid Glass Floating TextUI Toast -->
+    <div id="zyra-textui-container" class="zyra-textui-toast" style="display: none;">
+        <div class="zyra-textui-content">
+            <div class="zyra-textui-icon">
+                <i class="fa-solid fa-circle-info" id="zyra-textui-icon-el"></i>
+            </div>
+            <span id="zyra-textui-text-el">PRESIONA [E] PARA CONTINUAR</span>
+        </div>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="app.js" defer></script>
+</body>
+</html>
